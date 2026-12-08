@@ -1,38 +1,34 @@
 {
-  "date": "2026-12-05T02:47:04",
+  "date": "2026-12-08T07:00:29",
   "reports": {
-    "V": {
+    "NVDA": {
       "findings": [
-        "Umsatz YoY: +11.4%",
-        "Gewinn YoY: +2.5%",
-        "Nettomarge QoQ: +1.06 Prozentpunkte",
-        "Verschuldung QoQ: -7.5%",
+        "Umsatz YoY: +68.8%",
+        "Gewinn YoY: +87.1%",
+        "Nettomarge QoQ: -9.43 Prozentpunkte",
+        "Verschuldung QoQ: +210.6%",
         "Cashflow: positiv"
       ],
       "momentum": {
-        "m5": 0.5177845412718707,
-        "m10": 7.241149241567513,
-        "m20": 2.1572783821417696
+        "m5": -16.334230501755854,
+        "m10": -20.582147841520904,
+        "m20": -26.636164751400948
       },
-      "score": 48.0,
-      "path": "Umsatz YoY: +11.4% | Gewinn YoY: +2.5% | Nettomarge QoQ: +1.06 Prozentpunkte | Verschuldung QoQ: -7.5% | Cashflow: positiv \u2016 Kurs: 5T +0.5%, 10T +7.2%, 20T +2.2%",
+      "score": 19.3,
+      "path": "Umsatz YoY: +68.8% | Gewinn YoY: +87.1% | Nettomarge QoQ: -9.43 Prozentpunkte | Verschuldung QoQ: +210.6% | Cashflow: positiv \u2016 Kurs: 5T -16.3%, 10T -20.6%, 20T -26.6%, Dauerhaft schwach",
       "lessons": ""
     },
-    "JPM": {
+    "AI.PA": {
       "findings": [
-        "Umsatz YoY: +9.6%",
-        "Gewinn YoY: +17.5%",
-        "Nettomarge QoQ: -9.52 Prozentpunkte",
-        "Verschuldung QoQ: -0.3%",
-        "Cashflow: positiv"
+        "Verschuldung QoQ: +7.5%"
       ],
       "momentum": {
-        "m5": -1.3837583347898863,
-        "m10": 2.3572625359849164,
-        "m20": -4.974733061279302
+        "m5": 1.0297460682906268,
+        "m10": 3.5169938803849554,
+        "m20": 2.533509776666465
       },
-      "score": 29.4,
-      "path": "Umsatz YoY: +9.6% | Gewinn YoY: +17.5% | Nettomarge QoQ: -9.52 Prozentpunkte | Verschuldung QoQ: -0.3% | Cashflow: positiv \u2016 Kurs: 5T -1.4%, 10T +2.4%, 20T -5.0%",
+      "score": 21.1,
+      "path": "Verschuldung QoQ: +7.5% \u2016 Kurs: 5T +1.0%, 10T +3.5%, 20T +2.5%",
       "lessons": ""
     },
     "MBG.DE": {
@@ -44,45 +40,12 @@
         "Cashflow: negativ"
       ],
       "momentum": {
-        "m5": -4.403081178421175,
-        "m10": -1.0233873802875104,
-        "m20": -10.39586009649518
+        "m5": -2.535436854487383,
+        "m10": -0.3853832764482923,
+        "m20": -10.463451992956019
       },
-      "score": -2.6,
-      "path": "Umsatz YoY: -8.9% | Gewinn YoY: +10.4% | Nettomarge QoQ: +1.62 Prozentpunkte | Verschuldung QoQ: -5.0% | Cashflow: negativ \u2016 Kurs: 5T -4.4%, 10T -1.0%, 20T -10.4%",
-      "lessons": ""
-    },
-    "BAS.DE": {
-      "findings": [
-        "Umsatz YoY: +16.6%",
-        "Gewinn YoY: -72.3%",
-        "Nettomarge QoQ: -23.14 Prozentpunkte",
-        "Verschuldung QoQ: -16.9%",
-        "Cashflow: positiv"
-      ],
-      "momentum": {
-        "m5": 1.0090983622766725,
-        "m10": 3.423822134950627,
-        "m20": -5.950625672210396
-      },
-      "score": 23.9,
-      "path": "Umsatz YoY: +16.6% | Gewinn YoY: -72.3% | Nettomarge QoQ: -23.14 Prozentpunkte | Verschuldung QoQ: -16.9% | Cashflow: positiv \u2016 Kurs: 5T +1.0%, 10T +3.4%, 20T -6.0%",
-      "lessons": ""
-    },
-    "MUV2.DE": {
-      "findings": [
-        "Umsatz YoY: +8.4%",
-        "Gewinn YoY: +10.5%",
-        "Nettomarge QoQ: +1.88 Prozentpunkte",
-        "Verschuldung QoQ: -1.7%"
-      ],
-      "momentum": {
-        "m5": -2.630683937787104,
-        "m10": -1.7241379310344862,
-        "m20": 0.14054599012864877
-      },
-      "score": 32.5,
-      "path": "Umsatz YoY: +8.4% | Gewinn YoY: +10.5% | Nettomarge QoQ: +1.88 Prozentpunkte | Verschuldung QoQ: -1.7% \u2016 Kurs: 5T -2.6%, 10T -1.7%, 20T +0.1%",
+      "score": 1.4,
+      "path": "Umsatz YoY: -8.9% | Gewinn YoY: +10.4% | Nettomarge QoQ: +1.62 Prozentpunkte | Verschuldung QoQ: -5.0% | Cashflow: negativ \u2016 Kurs: 5T -2.5%, 10T -0.4%, 20T -10.5%",
       "lessons": ""
     },
     "RWE.DE": {
@@ -93,297 +56,28 @@
         "Cashflow: negativ"
       ],
       "momentum": {
-        "m5": 6.322044800376281,
-        "m10": 9.29982088729584,
-        "m20": 5.62109943229574
+        "m5": 5.212289487993749,
+        "m10": 7.210690169030132,
+        "m20": 4.027304900688322
       },
-      "score": -8.7,
-      "path": "Umsatz YoY: +7.8% | Gewinn YoY: -305.4% | Nettomarge QoQ: -82.36 Prozentpunkte | Cashflow: negativ \u2016 Kurs: 5T +6.3%, 10T +9.3%, 20T +5.6%",
+      "score": -9.7,
+      "path": "Umsatz YoY: +7.8% | Gewinn YoY: -305.4% | Nettomarge QoQ: -82.36 Prozentpunkte | Cashflow: negativ \u2016 Kurs: 5T +5.2%, 10T +7.2%, 20T +4.0%",
       "lessons": ""
     },
-    "ASML.AS": {
+    "MUV2.DE": {
       "findings": [
-        "Umsatz YoY: +20.0%",
-        "Gewinn YoY: +74.7%",
-        "Nettomarge QoQ: +11.25 Prozentpunkte",
-        "Verschuldung QoQ: -1.1%",
-        "Cashflow: positiv"
+        "Umsatz YoY: +8.4%",
+        "Gewinn YoY: +10.5%",
+        "Nettomarge QoQ: +1.88 Prozentpunkte",
+        "Verschuldung QoQ: -1.7%"
       ],
       "momentum": {
-        "m5": 5.492491554935319,
-        "m10": 8.202058975010695,
-        "m20": -1.542530939109299
+        "m5": -2.0569076958905197,
+        "m10": -1.888736184560913,
+        "m20": 0.9540679176788913
       },
-      "score": 49.8,
-      "path": "Umsatz YoY: +20.0% | Gewinn YoY: +74.7% | Nettomarge QoQ: +11.25 Prozentpunkte | Verschuldung QoQ: -1.1% | Cashflow: positiv \u2016 Kurs: 5T +5.5%, 10T +8.2%, 20T -1.5%",
-      "lessons": ""
-    },
-    "IFX.DE": {
-      "findings": [
-        "Umsatz YoY: +5.8%",
-        "Gewinn YoY: +82.3%",
-        "Nettomarge QoQ: +2.24 Prozentpunkte",
-        "Verschuldung QoQ: -12.7%",
-        "Cashflow: positiv"
-      ],
-      "momentum": {
-        "m5": 10.048284118711548,
-        "m10": 5.3257087517166735,
-        "m20": 4.600588991578491
-      },
-      "score": 62.7,
-      "path": "Umsatz YoY: +5.8% | Gewinn YoY: +82.3% | Nettomarge QoQ: +2.24 Prozentpunkte | Verschuldung QoQ: -12.7% | Cashflow: positiv \u2016 Kurs: 5T +10.0%, 10T +5.3%, 20T +4.6%",
-      "lessons": ""
-    },
-    "ADS.DE": {
-      "findings": [
-        "Umsatz YoY: +19.4%",
-        "Gewinn YoY: +771.6%",
-        "Nettomarge QoQ: +4.47 Prozentpunkte",
-        "Verschuldung QoQ: +0.1%",
-        "Cashflow: positiv"
-      ],
-      "momentum": {
-        "m5": -1.5530699523953917,
-        "m10": 3.727269028172353,
-        "m20": -1.9478711520075187
-      },
-      "score": 55.7,
-      "path": "Umsatz YoY: +19.4% | Gewinn YoY: +771.6% | Nettomarge QoQ: +4.47 Prozentpunkte | Verschuldung QoQ: +0.1% | Cashflow: positiv \u2016 Kurs: 5T -1.6%, 10T +3.7%, 20T -1.9%",
-      "lessons": ""
-    },
-    "ALV.DE": {
-      "findings": [
-        "Umsatz YoY: -7.6%",
-        "Gewinn YoY: +4.5%",
-        "Nettomarge QoQ: +2.32 Prozentpunkte"
-      ],
-      "momentum": {
-        "m5": 0.17264098426501562,
-        "m10": 2.7445827244565235,
-        "m20": 2.904013727836108
-      },
-      "score": 23.3,
-      "path": "Umsatz YoY: -7.6% | Gewinn YoY: +4.5% | Nettomarge QoQ: +2.32 Prozentpunkte \u2016 Kurs: 5T +0.2%, 10T +2.7%, 20T +2.9%",
-      "lessons": ""
-    },
-    "HNR1.DE": {
-      "findings": [
-        "Umsatz YoY: -10.0%",
-        "Gewinn YoY: +2.7%",
-        "Nettomarge QoQ: -0.16 Prozentpunkte",
-        "Cashflow: positiv"
-      ],
-      "momentum": {
-        "m5": -1.355013494103352,
-        "m10": -0.8849474792250955,
-        "m20": -0.6143303047674964
-      },
-      "score": 20.6,
-      "path": "Umsatz YoY: -10.0% | Gewinn YoY: +2.7% | Nettomarge QoQ: -0.16 Prozentpunkte | Cashflow: positiv \u2016 Kurs: 5T -1.4%, 10T -0.9%, 20T -0.6%",
-      "lessons": ""
-    },
-    "MC.PA": {
-      "findings": [
-        "Verschuldung QoQ: +1.0%"
-      ],
-      "momentum": {
-        "m5": 0.8655624249270799,
-        "m10": 5.88308884304467,
-        "m20": -1.0592093627269317
-      },
-      "score": 28.8,
-      "path": "Verschuldung QoQ: +1.0% \u2016 Kurs: 5T +0.9%, 10T +5.9%, 20T -1.1%",
-      "lessons": ""
-    },
-    "SIE.DE": {
-      "findings": [
-        "Umsatz YoY: +23.7%",
-        "Gewinn YoY: +6.5%",
-        "Nettomarge QoQ: -1.79 Prozentpunkte",
-        "Verschuldung QoQ: -5.4%",
-        "Cashflow: positiv"
-      ],
-      "momentum": {
-        "m5": 6.591446355571828,
-        "m10": 5.733362047301105,
-        "m20": 2.12403043169207
-      },
-      "score": 57.8,
-      "path": "Umsatz YoY: +23.7% | Gewinn YoY: +6.5% | Nettomarge QoQ: -1.79 Prozentpunkte | Verschuldung QoQ: -5.4% | Cashflow: positiv \u2016 Kurs: 5T +6.6%, 10T +5.7%, 20T +2.1%",
-      "lessons": ""
-    },
-    "BMW.DE": {
-      "findings": [
-        "Umsatz YoY: -9.0%",
-        "Gewinn YoY: -17.5%",
-        "Nettomarge QoQ: +0.84 Prozentpunkte",
-        "Cashflow: positiv"
-      ],
-      "momentum": {
-        "m5": -3.6481408032987717,
-        "m10": 5.723908390750032,
-        "m20": -4.78436678468065
-      },
-      "score": -6.7,
-      "path": "Umsatz YoY: -9.0% | Gewinn YoY: -17.5% | Nettomarge QoQ: +0.84 Prozentpunkte | Cashflow: positiv \u2016 Kurs: 5T -3.6%, 10T +5.7%, 20T -4.8%",
-      "lessons": ""
-    },
-    "AAPL": {
-      "findings": [
-        "Umsatz YoY: -20.4%",
-        "Gewinn YoY: -27.0%",
-        "Nettomarge QoQ: -0.40 Prozentpunkte",
-        "Verschuldung QoQ: -5.0%",
-        "Cashflow: positiv"
-      ],
-      "momentum": {
-        "m5": -2.2966115488170957,
-        "m10": 0.9662533810672391,
-        "m20": 1.0990465700088103
-      },
-      "score": 12.0,
-      "path": "Umsatz YoY: -20.4% | Gewinn YoY: -27.0% | Nettomarge QoQ: -0.40 Prozentpunkte | Verschuldung QoQ: -5.0% | Cashflow: positiv \u2016 Kurs: 5T -2.3%, 10T +1.0%, 20T +1.1%",
-      "lessons": ""
-    },
-    "GOOGL": {
-      "findings": [
-        "Umsatz YoY: +12.1%",
-        "Gewinn YoY: -23.2%",
-        "Nettomarge QoQ: -72.91 Prozentpunkte",
-        "Verschuldung QoQ: +25.9%",
-        "Cashflow: negativ"
-      ],
-      "momentum": {
-        "m5": -3.3100653518273737,
-        "m10": 7.576616327829799,
-        "m20": 0.21420600876305151
-      },
-      "score": -3.2,
-      "path": "Umsatz YoY: +12.1% | Gewinn YoY: -23.2% | Nettomarge QoQ: -72.91 Prozentpunkte | Verschuldung QoQ: +25.9% | Cashflow: negativ \u2016 Kurs: 5T -3.3%, 10T +7.6%, 20T +0.2%",
-      "lessons": ""
-    },
-    "NVDA": {
-      "findings": [
-        "Verschuldung QoQ: +210.6%",
-        "Cashflow: positiv"
-      ],
-      "momentum": {
-        "m5": -8.861456982092186,
-        "m10": 10.7558780664742,
-        "m20": -25.508009624208604
-      },
-      "score": 20.3,
-      "path": "Verschuldung QoQ: +210.6% | Cashflow: positiv \u2016 Kurs: 5T -8.9%, 10T +10.8%, 20T -25.5%",
-      "lessons": ""
-    },
-    "MSFT": {
-      "findings": [
-        "Umsatz YoY: +13.5%",
-        "Gewinn YoY: -4.8%",
-        "Nettomarge QoQ: -0.04 Prozentpunkte",
-        "Verschuldung QoQ: +0.7%",
-        "Cashflow: positiv"
-      ],
-      "momentum": {
-        "m5": -7.635470294533453,
-        "m10": -7.1245747949312825,
-        "m20": -15.028121694832153
-      },
-      "score": 25.7,
-      "path": "Umsatz YoY: +13.5% | Gewinn YoY: -4.8% | Nettomarge QoQ: -0.04 Prozentpunkte | Verschuldung QoQ: +0.7% | Cashflow: positiv \u2016 Kurs: 5T -7.6%, 10T -7.1%, 20T -15.0%, Dauerhaft schwach",
-      "lessons": ""
-    },
-    "SAP.DE": {
-      "findings": [
-        "Umsatz YoY: +6.1%",
-        "Gewinn YoY: +33.9%",
-        "Nettomarge QoQ: -0.17 Prozentpunkte",
-        "Verschuldung QoQ: +0.8%",
-        "Cashflow: positiv"
-      ],
-      "momentum": {
-        "m5": -4.917192367204892,
-        "m10": 1.2739610681551605,
-        "m20": -11.734280297764677
-      },
-      "score": 32.3,
-      "path": "Umsatz YoY: +6.1% | Gewinn YoY: +33.9% | Nettomarge QoQ: -0.17 Prozentpunkte | Verschuldung QoQ: +0.8% | Cashflow: positiv \u2016 Kurs: 5T -4.9%, 10T +1.3%, 20T -11.7%",
-      "lessons": ""
-    },
-    "AI.PA": {
-      "findings": [
-        "Verschuldung QoQ: +7.5%"
-      ],
-      "momentum": {
-        "m5": 1.406541390815197,
-        "m10": 3.7743905330757777,
-        "m20": 3.663864590231869
-      },
-      "score": 21.1,
-      "path": "Verschuldung QoQ: +7.5% \u2016 Kurs: 5T +1.4%, 10T +3.8%, 20T +3.7%",
-      "lessons": ""
-    },
-    "AMZN": {
-      "findings": [
-        "Umsatz YoY: -5.4%",
-        "Gewinn YoY: -2.4%",
-        "Verschuldung QoQ: +29.6%",
-        "Cashflow: negativ"
-      ],
-      "momentum": {
-        "m5": -1.630975543475699,
-        "m10": 3.1196810306093115,
-        "m20": -1.8434183361104806
-      },
-      "score": -1.1,
-      "path": "Umsatz YoY: -5.4% | Gewinn YoY: -2.4% | Verschuldung QoQ: +29.6% | Cashflow: negativ \u2016 Kurs: 5T -1.6%, 10T +3.1%, 20T -1.8%",
-      "lessons": ""
-    },
-    "DHL.DE": {
-      "findings": [
-        "Umsatz YoY: +2.6%",
-        "Gewinn YoY: -14.4%",
-        "Nettomarge QoQ: -0.51 Prozentpunkte",
-        "Cashflow: positiv"
-      ],
-      "momentum": {
-        "m5": 3.547827679177984,
-        "m10": 4.273209293538094,
-        "m20": 2.6197870488990693
-      },
-      "score": 21.6,
-      "path": "Umsatz YoY: +2.6% | Gewinn YoY: -14.4% | Nettomarge QoQ: -0.51 Prozentpunkte | Cashflow: positiv \u2016 Kurs: 5T +3.5%, 10T +4.3%, 20T +2.6%",
-      "lessons": ""
-    },
-    "OR.PA": {
-      "findings": [
-        "Verschuldung QoQ: +40.3%"
-      ],
-      "momentum": {
-        "m5": 3.019383682433441,
-        "m10": 5.103451082076149,
-        "m20": 1.6451811060227417
-      },
-      "score": 23.3,
-      "path": "Verschuldung QoQ: +40.3% \u2016 Kurs: 5T +3.0%, 10T +5.1%, 20T +1.6%",
-      "lessons": ""
-    },
-    "META": {
-      "findings": [
-        "Umsatz YoY: +7.9%",
-        "Gewinn YoY: -56.7%",
-        "Nettomarge QoQ: -10.80 Prozentpunkte",
-        "Verschuldung QoQ: +2.2%",
-        "Cashflow: negativ"
-      ],
-      "momentum": {
-        "m5": -1.2265709276588765,
-        "m10": 11.56479249800002,
-        "m20": 2.5485515317157814
-      },
-      "score": 27.2,
-      "path": "Umsatz YoY: +7.9% | Gewinn YoY: -56.7% | Nettomarge QoQ: -10.80 Prozentpunkte | Verschuldung QoQ: +2.2% | Cashflow: negativ \u2016 Kurs: 5T -1.2%, 10T +11.6%, 20T +2.5%",
+      "score": 32.5,
+      "path": "Umsatz YoY: +8.4% | Gewinn YoY: +10.5% | Nettomarge QoQ: +1.88 Prozentpunkte | Verschuldung QoQ: -1.7% \u2016 Kurs: 5T -2.1%, 10T -1.9%, 20T +1.0%",
       "lessons": ""
     },
     "AIR.DE": {
@@ -395,12 +89,46 @@
         "Cashflow: negativ"
       ],
       "momentum": {
-        "m5": 3.662273068572275,
-        "m10": 6.815787867495882,
-        "m20": 3.3560787927310765
+        "m5": 3.7618843626352927,
+        "m10": 2.5745855569820675,
+        "m20": -2.571568604949892
       },
-      "score": 5.5,
-      "path": "Umsatz YoY: -32.8% | Gewinn YoY: -47.9% | Nettomarge QoQ: -0.38 Prozentpunkte | Verschuldung QoQ: -4.1% | Cashflow: negativ \u2016 Kurs: 5T +3.7%, 10T +6.8%, 20T +3.4%",
+      "score": 3.5,
+      "path": "Umsatz YoY: -32.8% | Gewinn YoY: -47.9% | Nettomarge QoQ: -0.38 Prozentpunkte | Verschuldung QoQ: -4.1% | Cashflow: negativ \u2016 Kurs: 5T +3.8%, 10T +2.6%, 20T -2.6%",
+      "lessons": ""
+    },
+    "V": {
+      "findings": [
+        "Umsatz YoY: +11.9%",
+        "Gewinn YoY: +2.5%",
+        "Nettomarge QoQ: +0.45 Prozentpunkte",
+        "Verschuldung QoQ: -7.5%",
+        "Cashflow: positiv"
+      ],
+      "momentum": {
+        "m5": 2.0213182844003974,
+        "m10": 5.901319985905551,
+        "m20": 2.8905008625571993
+      },
+      "score": 49.4,
+      "path": "Umsatz YoY: +11.9% | Gewinn YoY: +2.5% | Nettomarge QoQ: +0.45 Prozentpunkte | Verschuldung QoQ: -7.5% | Cashflow: positiv \u2016 Kurs: 5T +2.0%, 10T +5.9%, 20T +2.9%",
+      "lessons": ""
+    },
+    "SIE.DE": {
+      "findings": [
+        "Umsatz YoY: +23.7%",
+        "Gewinn YoY: +6.5%",
+        "Nettomarge QoQ: -1.79 Prozentpunkte",
+        "Verschuldung QoQ: -5.4%",
+        "Cashflow: positiv"
+      ],
+      "momentum": {
+        "m5": 5.89165451011564,
+        "m10": 0.999432003577172,
+        "m20": -1.1808163125576532
+      },
+      "score": 55.8,
+      "path": "Umsatz YoY: +23.7% | Gewinn YoY: +6.5% | Nettomarge QoQ: -1.79 Prozentpunkte | Verschuldung QoQ: -5.4% | Cashflow: positiv \u2016 Kurs: 5T +5.9%, 10T +1.0%, 20T -1.2%",
       "lessons": ""
     },
     "ENR.DE": {
@@ -412,12 +140,288 @@
         "Cashflow: positiv"
       ],
       "momentum": {
-        "m5": 11.914754607548051,
-        "m10": 12.72819914370491,
-        "m20": 12.938193569951384
+        "m5": 7.1346154462620825,
+        "m10": 2.83093011828095,
+        "m20": 4.786458408579586
       },
-      "score": 65.2,
-      "path": "Umsatz YoY: +32.6% | Gewinn YoY: +85.7% | Nettomarge QoQ: +0.34 Prozentpunkte | Verschuldung QoQ: +0.5% | Cashflow: positiv \u2016 Kurs: 5T +11.9%, 10T +12.7%, 20T +12.9%",
+      "score": 60.2,
+      "path": "Umsatz YoY: +32.6% | Gewinn YoY: +85.7% | Nettomarge QoQ: +0.34 Prozentpunkte | Verschuldung QoQ: +0.5% | Cashflow: positiv \u2016 Kurs: 5T +7.1%, 10T +2.8%, 20T +4.8%",
+      "lessons": ""
+    },
+    "BAS.DE": {
+      "findings": [
+        "Umsatz YoY: +16.6%",
+        "Gewinn YoY: -72.3%",
+        "Nettomarge QoQ: -23.14 Prozentpunkte",
+        "Verschuldung QoQ: -16.9%",
+        "Cashflow: positiv"
+      ],
+      "momentum": {
+        "m5": 0.2351997859821875,
+        "m10": 2.351644618177162,
+        "m20": -5.0324961211930415
+      },
+      "score": 21.9,
+      "path": "Umsatz YoY: +16.6% | Gewinn YoY: -72.3% | Nettomarge QoQ: -23.14 Prozentpunkte | Verschuldung QoQ: -16.9% | Cashflow: positiv \u2016 Kurs: 5T +0.2%, 10T +2.4%, 20T -5.0%",
+      "lessons": ""
+    },
+    "META": {
+      "findings": [
+        "Umsatz YoY: +7.5%",
+        "Gewinn YoY: -56.7%",
+        "Nettomarge QoQ: -10.98 Prozentpunkte",
+        "Verschuldung QoQ: +2.2%",
+        "Cashflow: negativ"
+      ],
+      "momentum": {
+        "m5": 0.40588376031664986,
+        "m10": 8.868808929925788,
+        "m20": 1.4391038774839382
+      },
+      "score": 29.0,
+      "path": "Umsatz YoY: +7.5% | Gewinn YoY: -56.7% | Nettomarge QoQ: -10.98 Prozentpunkte | Verschuldung QoQ: +2.2% | Cashflow: negativ \u2016 Kurs: 5T +0.4%, 10T +8.9%, 20T +1.4%",
+      "lessons": ""
+    },
+    "BMW.DE": {
+      "findings": [
+        "Umsatz YoY: -9.0%",
+        "Gewinn YoY: -17.5%",
+        "Nettomarge QoQ: +0.84 Prozentpunkte",
+        "Cashflow: positiv"
+      ],
+      "momentum": {
+        "m5": -1.9138737579011411,
+        "m10": 7.3298467038069415,
+        "m20": -2.4804605323362705
+      },
+      "score": 0.3,
+      "path": "Umsatz YoY: -9.0% | Gewinn YoY: -17.5% | Nettomarge QoQ: +0.84 Prozentpunkte | Cashflow: positiv \u2016 Kurs: 5T -1.9%, 10T +7.3%, 20T -2.5%",
+      "lessons": ""
+    },
+    "DHL.DE": {
+      "findings": [
+        "Umsatz YoY: +2.6%",
+        "Gewinn YoY: -14.4%",
+        "Nettomarge QoQ: -0.51 Prozentpunkte",
+        "Cashflow: positiv"
+      ],
+      "momentum": {
+        "m5": 2.572898832983972,
+        "m10": 2.890571810134923,
+        "m20": 1.978171656694938
+      },
+      "score": 19.6,
+      "path": "Umsatz YoY: +2.6% | Gewinn YoY: -14.4% | Nettomarge QoQ: -0.51 Prozentpunkte | Cashflow: positiv \u2016 Kurs: 5T +2.6%, 10T +2.9%, 20T +2.0%",
+      "lessons": ""
+    },
+    "MC.PA": {
+      "findings": [
+        "Verschuldung QoQ: +1.0%"
+      ],
+      "momentum": {
+        "m5": 1.6399728113989376,
+        "m10": 3.456843070828075,
+        "m20": -0.052136973827010547
+      },
+      "score": 28.8,
+      "path": "Verschuldung QoQ: +1.0% \u2016 Kurs: 5T +1.6%, 10T +3.5%, 20T -0.1%",
+      "lessons": ""
+    },
+    "SAP.DE": {
+      "findings": [
+        "Umsatz YoY: +6.1%",
+        "Gewinn YoY: +33.9%",
+        "Nettomarge QoQ: -0.17 Prozentpunkte",
+        "Verschuldung QoQ: +0.8%",
+        "Cashflow: positiv"
+      ],
+      "momentum": {
+        "m5": -0.6758177623377826,
+        "m10": 2.533004890771995,
+        "m20": -9.728323615242317
+      },
+      "score": 41.3,
+      "path": "Umsatz YoY: +6.1% | Gewinn YoY: +33.9% | Nettomarge QoQ: -0.17 Prozentpunkte | Verschuldung QoQ: +0.8% | Cashflow: positiv \u2016 Kurs: 5T -0.7%, 10T +2.5%, 20T -9.7%",
+      "lessons": ""
+    },
+    "ALV.DE": {
+      "findings": [
+        "Umsatz YoY: -7.6%",
+        "Gewinn YoY: +4.5%",
+        "Nettomarge QoQ: +2.32 Prozentpunkte"
+      ],
+      "momentum": {
+        "m5": 0.14995977406531136,
+        "m10": 2.297592997811826,
+        "m20": 2.297592997811826
+      },
+      "score": 23.3,
+      "path": "Umsatz YoY: -7.6% | Gewinn YoY: +4.5% | Nettomarge QoQ: +2.32 Prozentpunkte \u2016 Kurs: 5T +0.1%, 10T +2.3%, 20T +2.3%",
+      "lessons": ""
+    },
+    "ASML.AS": {
+      "findings": [
+        "Umsatz YoY: +20.0%",
+        "Gewinn YoY: +74.7%",
+        "Nettomarge QoQ: +11.25 Prozentpunkte",
+        "Verschuldung QoQ: -1.1%",
+        "Cashflow: positiv"
+      ],
+      "momentum": {
+        "m5": 1.0638297872340496,
+        "m10": -2.9240648168244787,
+        "m20": -8.096446262448442
+      },
+      "score": 36.8,
+      "path": "Umsatz YoY: +20.0% | Gewinn YoY: +74.7% | Nettomarge QoQ: +11.25 Prozentpunkte | Verschuldung QoQ: -1.1% | Cashflow: positiv \u2016 Kurs: 5T +1.1%, 10T -2.9%, 20T -8.1%, Erholung nach Minus",
+      "lessons": ""
+    },
+    "IFX.DE": {
+      "findings": [
+        "Umsatz YoY: +5.8%",
+        "Gewinn YoY: +82.3%",
+        "Nettomarge QoQ: +2.24 Prozentpunkte",
+        "Verschuldung QoQ: -12.7%",
+        "Cashflow: positiv"
+      ],
+      "momentum": {
+        "m5": 5.875733268661532,
+        "m10": -2.8707134287748293,
+        "m20": -3.280208165970433
+      },
+      "score": 54.7,
+      "path": "Umsatz YoY: +5.8% | Gewinn YoY: +82.3% | Nettomarge QoQ: +2.24 Prozentpunkte | Verschuldung QoQ: -12.7% | Cashflow: positiv \u2016 Kurs: 5T +5.9%, 10T -2.9%, 20T -3.3%",
+      "lessons": ""
+    },
+    "GOOGL": {
+      "findings": [
+        "Umsatz YoY: +12.1%",
+        "Gewinn YoY: -23.2%",
+        "Nettomarge QoQ: -72.91 Prozentpunkte",
+        "Verschuldung QoQ: +25.9%",
+        "Cashflow: negativ"
+      ],
+      "momentum": {
+        "m5": -4.002945174629469,
+        "m10": 2.08152736353473,
+        "m20": -0.06177118376397006
+      },
+      "score": -5.2,
+      "path": "Umsatz YoY: +12.1% | Gewinn YoY: -23.2% | Nettomarge QoQ: -72.91 Prozentpunkte | Verschuldung QoQ: +25.9% | Cashflow: negativ \u2016 Kurs: 5T -4.0%, 10T +2.1%, 20T -0.1%",
+      "lessons": ""
+    },
+    "OR.PA": {
+      "findings": [
+        "Verschuldung QoQ: +40.3%"
+      ],
+      "momentum": {
+        "m5": 3.990133949659347,
+        "m10": 5.852822338045494,
+        "m20": 3.8272172271050175
+      },
+      "score": 23.3,
+      "path": "Verschuldung QoQ: +40.3% \u2016 Kurs: 5T +4.0%, 10T +5.9%, 20T +3.8%",
+      "lessons": ""
+    },
+    "JPM": {
+      "findings": [
+        "Umsatz YoY: +9.6%",
+        "Gewinn YoY: +17.5%",
+        "Nettomarge QoQ: -9.52 Prozentpunkte",
+        "Verschuldung QoQ: -0.3%",
+        "Cashflow: positiv"
+      ],
+      "momentum": {
+        "m5": -2.8786482965482807,
+        "m10": -0.5936982445116645,
+        "m20": -7.980586080618757
+      },
+      "score": 22.4,
+      "path": "Umsatz YoY: +9.6% | Gewinn YoY: +17.5% | Nettomarge QoQ: -9.52 Prozentpunkte | Verschuldung QoQ: -0.3% | Cashflow: positiv \u2016 Kurs: 5T -2.9%, 10T -0.6%, 20T -8.0%",
+      "lessons": ""
+    },
+    "ADS.DE": {
+      "findings": [
+        "Umsatz YoY: +19.4%",
+        "Gewinn YoY: +771.6%",
+        "Nettomarge QoQ: +4.47 Prozentpunkte",
+        "Verschuldung QoQ: +0.1%",
+        "Cashflow: positiv"
+      ],
+      "momentum": {
+        "m5": 0.7042325410881345,
+        "m10": 2.0820939160732133,
+        "m20": -3.8386051901773577
+      },
+      "score": 55.7,
+      "path": "Umsatz YoY: +19.4% | Gewinn YoY: +771.6% | Nettomarge QoQ: +4.47 Prozentpunkte | Verschuldung QoQ: +0.1% | Cashflow: positiv \u2016 Kurs: 5T +0.7%, 10T +2.1%, 20T -3.8%",
+      "lessons": ""
+    },
+    "AAPL": {
+      "findings": [
+        "Umsatz YoY: -20.4%",
+        "Gewinn YoY: -27.0%",
+        "Nettomarge QoQ: -0.40 Prozentpunkte",
+        "Verschuldung QoQ: -5.0%",
+        "Cashflow: positiv"
+      ],
+      "momentum": {
+        "m5": -0.49261396232849197,
+        "m10": 0.10885897141910128,
+        "m20": -0.2750227843052344
+      },
+      "score": 14.0,
+      "path": "Umsatz YoY: -20.4% | Gewinn YoY: -27.0% | Nettomarge QoQ: -0.40 Prozentpunkte | Verschuldung QoQ: -5.0% | Cashflow: positiv \u2016 Kurs: 5T -0.5%, 10T +0.1%, 20T -0.3%",
+      "lessons": ""
+    },
+    "MSFT": {
+      "findings": [
+        "Umsatz YoY: +13.5%",
+        "Gewinn YoY: -4.8%",
+        "Nettomarge QoQ: -0.04 Prozentpunkte",
+        "Verschuldung QoQ: +0.7%",
+        "Cashflow: positiv"
+      ],
+      "momentum": {
+        "m5": -3.5523460300350362,
+        "m10": -6.889338614371832,
+        "m20": -15.72400335748474
+      },
+      "score": 25.7,
+      "path": "Umsatz YoY: +13.5% | Gewinn YoY: -4.8% | Nettomarge QoQ: -0.04 Prozentpunkte | Verschuldung QoQ: +0.7% | Cashflow: positiv \u2016 Kurs: 5T -3.6%, 10T -6.9%, 20T -15.7%, Dauerhaft schwach",
+      "lessons": ""
+    },
+    "AMZN": {
+      "findings": [
+        "Umsatz YoY: +12.1%",
+        "Gewinn YoY: -2.4%",
+        "Nettomarge QoQ: -6.42 Prozentpunkte",
+        "Verschuldung QoQ: +29.6%",
+        "Cashflow: negativ"
+      ],
+      "momentum": {
+        "m5": -2.750691929782134,
+        "m10": -0.05090445323747694,
+        "m20": -4.371932150434644
+      },
+      "score": -6.1,
+      "path": "Umsatz YoY: +12.1% | Gewinn YoY: -2.4% | Nettomarge QoQ: -6.42 Prozentpunkte | Verschuldung QoQ: +29.6% | Cashflow: negativ \u2016 Kurs: 5T -2.8%, 10T -0.1%, 20T -4.4%",
+      "lessons": ""
+    },
+    "HNR1.DE": {
+      "findings": [
+        "Umsatz YoY: -10.0%",
+        "Gewinn YoY: +2.7%",
+        "Nettomarge QoQ: -0.16 Prozentpunkte",
+        "Cashflow: positiv"
+      ],
+      "momentum": {
+        "m5": -0.8754229304766437,
+        "m10": -0.20339189949681868,
+        "m20": 1.8685099987835185
+      },
+      "score": 22.6,
+      "path": "Umsatz YoY: -10.0% | Gewinn YoY: +2.7% | Nettomarge QoQ: -0.16 Prozentpunkte | Cashflow: positiv \u2016 Kurs: 5T -0.9%, 10T -0.2%, 20T +1.9%",
       "lessons": ""
     }
   }
