@@ -1,13 +1,15 @@
 {
   "tp_success": {
     "HNR1.DE": 3,
-    "MUV2.DE": 2
+    "MUV2.DE": 2,
+    "V": 1
   },
   "dip_success": {},
   "dip_fail": {},
   "bias": {
     "HNR1.DE": 0.15000000000000002,
-    "MUV2.DE": 0.1
+    "MUV2.DE": 0.1,
+    "V": 0.05
   },
   "episodes": [
     {
@@ -115,6 +117,18 @@
       "price": 376.4163,
       "reason": "Neukauf V (Score 37, ~40% Cash) · Cash-Druck",
       "report_summary": "Verschuldung QoQ: -0.5% | Cashflow: positiv ‖ Kurs: 5T -0.7%, 10T +4.6%, 20T +8.6%",
+      "outcome": "offen",
+      "lesson": ""
+    },
+    {
+      "id": "ep_20261210_091350_V",
+      "date": "2026-12-10T09:13:50",
+      "ticker": "V",
+      "action": "verkauf",
+      "score": 49.4,
+      "price": 404.8062,
+      "reason": "Vollverkauf (Lohn): +7.5% ≥ +7.0%",
+      "report_summary": "Umsatz YoY: +11.9% | Gewinn YoY: +2.5% | Nettomarge QoQ: +0.45 Prozentpunkte | Verschuldung QoQ: -7.5% | Cashflow: positiv ‖ Kurs: 5T +2.2%, 10T +3.6%, 20T +3.3%",
       "outcome": "offen",
       "lesson": ""
     }
