@@ -1,45 +1,37 @@
 {
-  "updated_at": "2026-12-18T00:14:43",
+  "updated_at": "2026-12-19T00:08:13",
   "scale": "1 = hoch (nahe Kauf), 2 = mittel, 3 = niedrig",
   "items": [
     {
-      "ticker": "NVDA",
-      "score": 46.8,
+      "ticker": "ASML.AS",
+      "score": 51.8,
       "scale": 1,
-      "momentum": 4.0,
-      "price": 128.42,
+      "momentum": 9.0,
+      "price": 1322.6,
       "note": "Kandidat Neukauf"
     },
     {
       "ticker": "V",
-      "score": 45.0,
+      "score": 47.0,
       "scale": 1,
-      "momentum": -1.0,
-      "price": 394.87,
+      "momentum": 1.0,
+      "price": 399.05,
       "note": "Kandidat Neukauf"
     },
     {
-      "ticker": "ASML.AS",
-      "score": 39.8,
+      "ticker": "SIE.DE",
+      "score": 44.8,
       "scale": 2,
-      "momentum": -3.0,
-      "price": 1299.0,
-      "note": "Kandidat Neukauf"
-    },
-    {
-      "ticker": "IFX.DE",
-      "score": 35.1,
-      "scale": 2,
-      "momentum": -12.0,
-      "price": 47.96,
+      "momentum": -7.0,
+      "price": 255.75,
       "note": "Kandidat Neukauf"
     },
     {
       "ticker": "META",
-      "score": 34.2,
-      "scale": 2,
-      "momentum": 8.0,
-      "price": 656.01,
+      "score": 36.2,
+      "scale": 1,
+      "momentum": 10.0,
+      "price": 663.95,
       "note": "Kandidat Neukauf"
     },
     {
@@ -47,79 +39,87 @@
       "score": 32.5,
       "scale": 2,
       "momentum": -2.0,
-      "price": 568.6,
+      "price": 578.2,
       "note": "Kandidat Neukauf"
-    },
-    {
-      "ticker": "SIE.DE",
-      "score": 26.8,
-      "scale": 2,
-      "momentum": -25.0,
-      "price": 254.65,
-      "note": "Kandidat Neukauf"
-    },
-    {
-      "ticker": "HNR1.DE",
-      "score": 20.6,
-      "scale": 3,
-      "momentum": -2.0,
-      "price": 286.8,
-      "note": "Beobachten"
-    },
-    {
-      "ticker": "OR.PA",
-      "score": 20.3,
-      "scale": 3,
-      "momentum": 1.0,
-      "price": 447.2,
-      "note": "Beobachten"
     },
     {
       "ticker": "JPM",
-      "score": 19.4,
-      "scale": 3,
-      "momentum": -12.0,
-      "price": 280.47,
-      "note": "Beobachten"
+      "score": 28.4,
+      "scale": 2,
+      "momentum": -3.0,
+      "price": 283.51,
+      "note": "Kandidat Neukauf"
     },
     {
       "ticker": "ALV.DE",
-      "score": 16.3,
+      "score": 21.3,
       "scale": 3,
-      "momentum": -7.0,
-      "price": 454.0,
-      "note": "Beobachten"
-    },
-    {
-      "ticker": "MBG.DE",
-      "score": 10.4,
-      "scale": 3,
-      "momentum": 0.0,
-      "price": 36.41,
+      "momentum": -2.0,
+      "price": 463.1,
       "note": "Beobachten"
     },
     {
       "ticker": "BAS.DE",
-      "score": 7.9,
+      "score": 19.9,
       "scale": 3,
-      "momentum": -14.0,
-      "price": 48.99,
+      "momentum": -2.0,
+      "price": 49.44,
       "note": "Beobachten"
     },
     {
-      "ticker": "BMW.DE",
-      "score": 7.3,
+      "ticker": "HNR1.DE",
+      "score": 12.6,
       "scale": 3,
-      "momentum": 7.0,
-      "price": 58.26,
+      "momentum": -10.0,
+      "price": 291.2,
+      "note": "Beobachten"
+    },
+    {
+      "ticker": "AAPL",
+      "score": 12.0,
+      "scale": 3,
+      "momentum": -2.0,
+      "price": 314.76,
       "note": "Beobachten"
     },
     {
       "ticker": "AI.PA",
-      "score": 6.1,
+      "score": 9.1,
       "scale": 3,
-      "momentum": -13.0,
-      "price": 181.44,
+      "momentum": -10.0,
+      "price": 182.18,
+      "note": "Beobachten"
+    },
+    {
+      "ticker": "OR.PA",
+      "score": 8.3,
+      "scale": 3,
+      "momentum": -11.0,
+      "price": 451.65,
+      "note": "Beobachten"
+    },
+    {
+      "ticker": "MC.PA",
+      "score": 5.8,
+      "scale": 3,
+      "momentum": -21.0,
+      "price": 368.05,
+      "note": "Beobachten"
+    },
+    {
+      "ticker": "GOOGL",
+      "score": 5.8,
+      "scale": 3,
+      "momentum": 5.0,
+      "price": 263.26,
+      "note": "Beobachten"
+    },
+    {
+      "ticker": "MBG.DE",
+      "score": 5.4,
+      "scale": 3,
+      "momentum": -5.0,
+      "price": 36.87,
       "note": "Beobachten"
     }
   ]

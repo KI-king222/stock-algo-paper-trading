@@ -131,6 +131,30 @@
       "report_summary": "Umsatz YoY: +11.9% | Gewinn YoY: +2.5% | Nettomarge QoQ: +0.45 Prozentpunkte | Verschuldung QoQ: -7.5% | Cashflow: positiv ‖ Kurs: 5T +2.2%, 10T +3.6%, 20T +3.3%",
       "outcome": "offen",
       "lesson": ""
+    },
+    {
+      "id": "ep_20261219_000813_NVDA",
+      "date": "2026-12-19T00:08:13",
+      "ticker": "NVDA",
+      "action": "neukauf",
+      "score": 51.8,
+      "price": 131.6043,
+      "reason": "Neukauf NVDA (Score 52, ~40% Cash) · Cash-Druck",
+      "report_summary": "Umsatz YoY: +70.0% | Verschuldung QoQ: +210.6% | Cashflow: positiv ‖ Kurs: 5T +14.2%, 10T +7.9%, 20T +12.7%",
+      "outcome": "offen",
+      "lesson": ""
+    },
+    {
+      "id": "ep_20261219_000813_IFX.DE",
+      "date": "2026-12-19T00:08:13",
+      "ticker": "IFX.DE",
+      "action": "neukauf",
+      "score": 52.1,
+      "price": 50.0,
+      "reason": "Neukauf IFX.DE (Score 52, ~40% Cash) · Cash-Druck",
+      "report_summary": "Umsatz YoY: +28.5% | Verschuldung QoQ: -12.7% | Cashflow: positiv ‖ Kurs: 5T +5.6%, 10T +2.0%, 20T +5.5%",
+      "outcome": "offen",
+      "lesson": ""
     }
   ]
 }
