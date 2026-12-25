@@ -1,10 +1,10 @@
 {
-  "last_run": "2026-12-24T01:11:36",
-  "headline": "Algo v4.3 24.12.2026 01:11 | Vermögen 10,168 € | Cash 824 € | Lohn 493 €",
+  "last_run": "2026-12-25T01:06:29",
+  "headline": "Algo v4.3 25.12.2026 01:06 | Vermögen 10,185 € | Cash 824 € | Lohn 493 €",
   "cash": 823.67,
-  "equity": 9674.92,
+  "equity": 9692.17,
   "external_profit": 492.96,
-  "wealth": 10167.88,
+  "wealth": 10185.13,
   "hinweis": "v4.3: TP 7.0% full Lohn, Cash ≤700€, Universe 26 (DE+EU+US), Watchlist 15.",
   "n_decisions": 6,
   "actions_summary": [
