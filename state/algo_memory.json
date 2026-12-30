@@ -2,14 +2,16 @@
   "tp_success": {
     "HNR1.DE": 3,
     "MUV2.DE": 2,
-    "V": 1
+    "V": 1,
+    "ENR.DE": 1
   },
   "dip_success": {},
   "dip_fail": {},
   "bias": {
     "HNR1.DE": 0.15000000000000002,
     "MUV2.DE": 0.1,
-    "V": 0.05
+    "V": 0.05,
+    "ENR.DE": 0.05
   },
   "episodes": [
     {
@@ -153,6 +155,30 @@
       "price": 50.0,
       "reason": "Neukauf IFX.DE (Score 52, ~40% Cash) · Cash-Druck",
       "report_summary": "Umsatz YoY: +28.5% | Verschuldung QoQ: -12.7% | Cashflow: positiv ‖ Kurs: 5T +5.6%, 10T +2.0%, 20T +5.5%",
+      "outcome": "offen",
+      "lesson": ""
+    },
+    {
+      "id": "ep_20261230_014709_ENR.DE",
+      "date": "2026-12-30T01:47:09",
+      "ticker": "ENR.DE",
+      "action": "verkauf",
+      "score": 65.2,
+      "price": 140.34,
+      "reason": "Vollverkauf (Lohn): +7.7% ≥ +7.0%",
+      "report_summary": "Umsatz YoY: +32.6% | Gewinn YoY: +85.7% | Nettomarge QoQ: +0.34 Prozentpunkte | Verschuldung QoQ: +0.5% | Cashflow: positiv ‖ Kurs: 5T +5.2%, 10T +12.0%, 20T +15.6%",
+      "outcome": "offen",
+      "lesson": ""
+    },
+    {
+      "id": "ep_20261230_014709_IFX.DE",
+      "date": "2026-12-30T01:47:09",
+      "ticker": "IFX.DE",
+      "action": "reinvestition",
+      "score": 51.1,
+      "price": 49.17,
+      "reason": "Reinvestition in IFX.DE (~40% Cash, Score 51)",
+      "report_summary": "Umsatz YoY: +28.5% | Verschuldung QoQ: -12.7% | Cashflow: positiv ‖ Kurs: 5T -1.8%, 10T +8.1%, 20T +12.9%",
       "outcome": "offen",
       "lesson": ""
     }

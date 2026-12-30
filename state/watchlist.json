@@ -1,13 +1,21 @@
 {
-  "updated_at": "2026-12-29T03:29:46",
+  "updated_at": "2026-12-30T01:47:09",
   "scale": "1 = hoch (nahe Kauf), 2 = mittel, 3 = niedrig",
   "items": [
+    {
+      "ticker": "ENR.DE",
+      "score": 65.2,
+      "scale": 1,
+      "momentum": 10.0,
+      "price": 140.34,
+      "note": "Kandidat Neukauf"
+    },
     {
       "ticker": "SIE.DE",
       "score": 54.8,
       "scale": 1,
       "momentum": 3.0,
-      "price": 264.9,
+      "price": 264.55,
       "note": "Kandidat Neukauf"
     },
     {
@@ -15,7 +23,7 @@
       "score": 51.0,
       "scale": 1,
       "momentum": 5.0,
-      "price": 419.0,
+      "price": 420.52,
       "note": "Kandidat Neukauf"
     },
     {
@@ -23,7 +31,7 @@
       "score": 45.8,
       "scale": 1,
       "momentum": 3.0,
-      "price": 1298.0,
+      "price": 1297.2,
       "note": "Kandidat Neukauf"
     },
     {
@@ -31,7 +39,7 @@
       "score": 38.5,
       "scale": 1,
       "momentum": 4.0,
-      "price": 599.8,
+      "price": 598.4,
       "note": "Kandidat Neukauf"
     },
     {
@@ -39,7 +47,7 @@
       "score": 33.4,
       "scale": 2,
       "momentum": 2.0,
-      "price": 291.86,
+      "price": 292.83,
       "note": "Kandidat Neukauf"
     },
     {
@@ -47,7 +55,7 @@
       "score": 32.2,
       "scale": 2,
       "momentum": 6.0,
-      "price": 683.32,
+      "price": 679.47,
       "note": "Kandidat Neukauf"
     },
     {
@@ -55,7 +63,15 @@
       "score": 28.3,
       "scale": 2,
       "momentum": 5.0,
-      "price": 486.0,
+      "price": 485.5,
+      "note": "Kandidat Neukauf"
+    },
+    {
+      "ticker": "MC.PA",
+      "score": 26.8,
+      "scale": 2,
+      "momentum": 0.0,
+      "price": 372.3,
       "note": "Kandidat Neukauf"
     },
     {
@@ -63,7 +79,7 @@
       "score": 24.6,
       "scale": 3,
       "momentum": 2.0,
-      "price": 301.6,
+      "price": 300.8,
       "note": "Beobachten"
     },
     {
@@ -71,15 +87,7 @@
       "score": 23.9,
       "scale": 3,
       "momentum": 2.0,
-      "price": 50.55,
-      "note": "Beobachten"
-    },
-    {
-      "ticker": "MC.PA",
-      "score": 21.8,
-      "scale": 3,
-      "momentum": -5.0,
-      "price": 375.5,
+      "price": 50.64,
       "note": "Beobachten"
     },
     {
@@ -87,7 +95,7 @@
       "score": 21.1,
       "scale": 3,
       "momentum": 2.0,
-      "price": 186.54,
+      "price": 186.0,
       "note": "Beobachten"
     },
     {
@@ -95,7 +103,7 @@
       "score": 19.6,
       "scale": 3,
       "momentum": 2.0,
-      "price": 59.14,
+      "price": 58.98,
       "note": "Beobachten"
     },
     {
@@ -103,7 +111,7 @@
       "score": 19.3,
       "scale": 3,
       "momentum": 0.0,
-      "price": 456.4,
+      "price": 451.45,
       "note": "Beobachten"
     },
     {
@@ -111,15 +119,7 @@
       "score": 16.4,
       "scale": 3,
       "momentum": 6.0,
-      "price": 39.43,
-      "note": "Beobachten"
-    },
-    {
-      "ticker": "AAPL",
-      "score": 16.0,
-      "scale": 3,
-      "momentum": 2.0,
-      "price": 322.17,
+      "price": 39.72,
       "note": "Beobachten"
     }
   ]

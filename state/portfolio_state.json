@@ -1,36 +1,27 @@
 {
   "starting_cash": 10000.0,
-  "cash": 823.6676201416017,
+  "cash": 3199.647596948242,
   "fee_per_trade": 1.0,
   "tax_rate": 0.26375,
   "freistellung_yearly": 1000.0,
-  "freistellung_remaining": 507.04049765624995,
-  "external_profit": 492.96,
+  "freistellung_remaining": 316.90047446289054,
+  "external_profit": 683.0999999999999,
   "taxes_paid_total": 0.0,
   "positions": {
     "SAP.DE": {
       "ticker": "SAP.DE",
       "shares": 14.0,
       "avg_cost": 204.03928593226843,
-      "current_price": 191.64,
+      "current_price": 193.16,
       "dip_buy_count": 0,
       "opened_at": "2026-10-21T09:15:00",
       "last_action_at": "2026-11-06T01:23:16.000109"
-    },
-    "ENR.DE": {
-      "ticker": "ENR.DE",
-      "shares": 19.0,
-      "avg_cost": 130.27999877929688,
-      "current_price": 137.8,
-      "dip_buy_count": 0,
-      "opened_at": "2026-10-21T09:15:00",
-      "last_action_at": "2026-10-21T09:15:00"
     },
     "ADS.DE": {
       "ticker": "ADS.DE",
       "shares": 9.0,
       "avg_cost": 174.55,
-      "current_price": 165.0,
+      "current_price": 164.15,
       "dip_buy_count": 0,
       "opened_at": "2026-11-08T09:09:54.136446",
       "last_action_at": "2026-11-08T09:09:54.136446"
@@ -39,7 +30,7 @@
       "ticker": "MSFT",
       "shares": 3.0,
       "avg_cost": 472.5665,
-      "current_price": 434.6078,
+      "current_price": 434.5914,
       "dip_buy_count": 0,
       "opened_at": "2026-11-08T09:09:54.136446",
       "last_action_at": "2026-11-08T09:09:54.136446"
@@ -48,19 +39,19 @@
       "ticker": "NVDA",
       "shares": 3.0,
       "avg_cost": 131.6043,
-      "current_price": 132.9418,
+      "current_price": 131.8435,
       "dip_buy_count": 0,
       "opened_at": "2026-12-19T00:08:13.604447",
       "last_action_at": "2026-12-19T00:08:13.604447"
     },
     "IFX.DE": {
       "ticker": "IFX.DE",
-      "shares": 9.0,
-      "avg_cost": 50.0,
-      "current_price": 49.1,
+      "shares": 11.0,
+      "avg_cost": 49.84909090909091,
+      "current_price": 49.17,
       "dip_buy_count": 0,
       "opened_at": "2026-12-19T00:08:13.604447",
-      "last_action_at": "2026-12-19T00:08:13.604447"
+      "last_action_at": "2026-12-30T01:47:09.772905"
     }
   },
   "trades": [
@@ -248,6 +239,28 @@
       "price": 50.0,
       "fee": 1.0,
       "reason": "Algo: Neukauf IFX.DE (Score 52, ~40% Cash) · Cash-Druck",
+      "locked_profit": 0.0,
+      "tax_paid": 0.0
+    },
+    {
+      "date": "2026-12-30T01:47:09.772905",
+      "ticker": "ENR.DE",
+      "action": "sell",
+      "shares": 19.0,
+      "price": 140.34,
+      "fee": 1.0,
+      "reason": "Algo: Vollverkauf (Lohn): +7.7% ≥ +7.0%",
+      "locked_profit": 190.14,
+      "tax_paid": 0.0
+    },
+    {
+      "date": "2026-12-30T01:47:09.772905",
+      "ticker": "IFX.DE",
+      "action": "buy",
+      "shares": 2.0,
+      "price": 49.17,
+      "fee": 1.0,
+      "reason": "Algo: Reinvestition in IFX.DE (~40% Cash, Score 51)",
       "locked_profit": 0.0,
       "tax_paid": 0.0
     }
