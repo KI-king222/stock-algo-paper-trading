@@ -1,37 +1,21 @@
 {
-  "updated_at": "2026-12-30T01:47:09",
+  "updated_at": "2026-12-31T01:30:57",
   "scale": "1 = hoch (nahe Kauf), 2 = mittel, 3 = niedrig",
   "items": [
     {
       "ticker": "ENR.DE",
-      "score": 65.2,
+      "score": 63.2,
       "scale": 1,
-      "momentum": 10.0,
-      "price": 140.34,
-      "note": "Kandidat Neukauf"
-    },
-    {
-      "ticker": "SIE.DE",
-      "score": 54.8,
-      "scale": 1,
-      "momentum": 3.0,
-      "price": 264.55,
-      "note": "Kandidat Neukauf"
-    },
-    {
-      "ticker": "V",
-      "score": 51.0,
-      "scale": 1,
-      "momentum": 5.0,
-      "price": 420.52,
+      "momentum": 8.0,
+      "price": 139.96,
       "note": "Kandidat Neukauf"
     },
     {
       "ticker": "ASML.AS",
-      "score": 45.8,
+      "score": 48.8,
       "scale": 1,
-      "momentum": 3.0,
-      "price": 1297.2,
+      "momentum": 6.0,
+      "price": 1294.6,
       "note": "Kandidat Neukauf"
     },
     {
@@ -39,7 +23,7 @@
       "score": 38.5,
       "scale": 1,
       "momentum": 4.0,
-      "price": 598.4,
+      "price": 600.0,
       "note": "Kandidat Neukauf"
     },
     {
@@ -47,15 +31,15 @@
       "score": 33.4,
       "scale": 2,
       "momentum": 2.0,
-      "price": 292.83,
+      "price": 290.81,
       "note": "Kandidat Neukauf"
     },
     {
       "ticker": "META",
-      "score": 32.2,
+      "score": 30.2,
       "scale": 2,
-      "momentum": 6.0,
-      "price": 679.47,
+      "momentum": 4.0,
+      "price": 665.35,
       "note": "Kandidat Neukauf"
     },
     {
@@ -63,63 +47,79 @@
       "score": 28.3,
       "scale": 2,
       "momentum": 5.0,
-      "price": 485.5,
-      "note": "Kandidat Neukauf"
-    },
-    {
-      "ticker": "MC.PA",
-      "score": 26.8,
-      "scale": 2,
-      "momentum": 0.0,
-      "price": 372.3,
+      "price": 486.4,
       "note": "Kandidat Neukauf"
     },
     {
       "ticker": "HNR1.DE",
-      "score": 24.6,
-      "scale": 3,
-      "momentum": 2.0,
+      "score": 26.6,
+      "scale": 2,
+      "momentum": 4.0,
       "price": 300.8,
+      "note": "Kandidat Neukauf"
+    },
+    {
+      "ticker": "MC.PA",
+      "score": 22.8,
+      "scale": 3,
+      "momentum": -4.0,
+      "price": 370.75,
       "note": "Beobachten"
     },
     {
       "ticker": "BAS.DE",
-      "score": 23.9,
+      "score": 21.9,
       "scale": 3,
-      "momentum": 2.0,
-      "price": 50.64,
-      "note": "Beobachten"
-    },
-    {
-      "ticker": "AI.PA",
-      "score": 21.1,
-      "scale": 3,
-      "momentum": 2.0,
-      "price": 186.0,
+      "momentum": 0.0,
+      "price": 50.84,
       "note": "Beobachten"
     },
     {
       "ticker": "DHL.DE",
-      "score": 19.6,
+      "score": 21.6,
       "scale": 3,
-      "momentum": 2.0,
-      "price": 58.98,
+      "momentum": 4.0,
+      "price": 59.36,
+      "note": "Beobachten"
+    },
+    {
+      "ticker": "AI.PA",
+      "score": 19.1,
+      "scale": 3,
+      "momentum": 0.0,
+      "price": 186.44,
       "note": "Beobachten"
     },
     {
       "ticker": "OR.PA",
-      "score": 19.3,
+      "score": 17.3,
       "scale": 3,
-      "momentum": 0.0,
-      "price": 451.45,
+      "momentum": -2.0,
+      "price": 453.5,
+      "note": "Beobachten"
+    },
+    {
+      "ticker": "AAPL",
+      "score": 16.0,
+      "scale": 3,
+      "momentum": 2.0,
+      "price": 320.77,
       "note": "Beobachten"
     },
     {
       "ticker": "MBG.DE",
-      "score": 16.4,
+      "score": 14.4,
       "scale": 3,
-      "momentum": 6.0,
-      "price": 39.72,
+      "momentum": 4.0,
+      "price": 39.9,
+      "note": "Beobachten"
+    },
+    {
+      "ticker": "BMW.DE",
+      "score": 5.3,
+      "scale": 3,
+      "momentum": 5.0,
+      "price": 62.74,
       "note": "Beobachten"
     }
   ]

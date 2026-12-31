@@ -181,6 +181,42 @@
       "report_summary": "Umsatz YoY: +28.5% | Verschuldung QoQ: -12.7% | Cashflow: positiv ‖ Kurs: 5T -1.8%, 10T +8.1%, 20T +12.9%",
       "outcome": "offen",
       "lesson": ""
+    },
+    {
+      "id": "ep_20261231_013057_IFX.DE",
+      "date": "2026-12-31T01:30:57",
+      "ticker": "IFX.DE",
+      "action": "reinvestition",
+      "score": 51.1,
+      "price": 49.435,
+      "reason": "Reinvestition in IFX.DE (~40% Cash, Score 51)",
+      "report_summary": "Umsatz YoY: +28.5% | Verschuldung QoQ: -12.7% | Cashflow: positiv ‖ Kurs: 5T -1.3%, 10T +9.5%, 20T +10.7%",
+      "outcome": "offen",
+      "lesson": ""
+    },
+    {
+      "id": "ep_20261231_013057_SIE.DE",
+      "date": "2026-12-31T01:30:57",
+      "ticker": "SIE.DE",
+      "action": "neukauf",
+      "score": 54.8,
+      "price": 266.65,
+      "reason": "Neukauf SIE.DE (Score 55, ~40% Cash) · Cash-Druck",
+      "report_summary": "Umsatz YoY: +23.7% | Gewinn YoY: +6.5% | Nettomarge QoQ: -1.79 Prozentpunkte | Verschuldung QoQ: -5.4% | Cashflow: positiv ‖ Kurs: 5T +2.6%, 10T +1.8%, 20T +4.6%",
+      "outcome": "offen",
+      "lesson": ""
+    },
+    {
+      "id": "ep_20261231_013057_V",
+      "date": "2026-12-31T01:30:57",
+      "ticker": "V",
+      "action": "neukauf",
+      "score": 49.0,
+      "price": 418.0743,
+      "reason": "Neukauf V (Score 49, ~40% Cash) · Cash-Druck",
+      "report_summary": "Umsatz YoY: +11.4% | Gewinn YoY: +2.5% | Nettomarge QoQ: +1.06 Prozentpunkte | Verschuldung QoQ: -7.5% | Cashflow: positiv ‖ Kurs: 5T +1.9%, 10T +7.2%, 20T +5.2%",
+      "outcome": "offen",
+      "lesson": ""
     }
   ]
 }
