@@ -30,7 +30,7 @@
       "ticker": "MSFT",
       "shares": 3.0,
       "avg_cost": 472.5665,
-      "current_price": 436.0574,
+      "current_price": 431.5406,
       "dip_buy_count": 0,
       "opened_at": "2026-11-08T09:09:54.136446",
       "last_action_at": "2026-11-08T09:09:54.136446"
@@ -39,7 +39,7 @@
       "ticker": "NVDA",
       "shares": 3.0,
       "avg_cost": 131.6043,
-      "current_price": 128.9481,
+      "current_price": 127.2512,
       "dip_buy_count": 0,
       "opened_at": "2026-12-19T00:08:13.604447",
       "last_action_at": "2026-12-19T00:08:13.604447"
@@ -66,7 +66,7 @@
       "ticker": "V",
       "shares": 2.0,
       "avg_cost": 418.0743,
-      "current_price": 418.0743,
+      "current_price": 409.7706,
       "dip_buy_count": 0,
       "opened_at": "2026-12-31T01:30:57.357760",
       "last_action_at": "2026-12-31T01:30:57.357760"

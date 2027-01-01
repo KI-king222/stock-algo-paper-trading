@@ -1,28 +1,28 @@
 {
-  "updated_at": "2026-12-31T01:30:57",
+  "updated_at": "2027-01-01T01:48:39",
   "scale": "1 = hoch (nahe Kauf), 2 = mittel, 3 = niedrig",
   "items": [
     {
       "ticker": "ENR.DE",
-      "score": 63.2,
+      "score": 65.2,
       "scale": 1,
-      "momentum": 8.0,
+      "momentum": 10.0,
       "price": 139.96,
       "note": "Kandidat Neukauf"
     },
     {
       "ticker": "ASML.AS",
-      "score": 48.8,
+      "score": 47.8,
       "scale": 1,
-      "momentum": 6.0,
-      "price": 1294.6,
+      "momentum": 5.0,
+      "price": 1290.2,
       "note": "Kandidat Neukauf"
     },
     {
       "ticker": "MUV2.DE",
-      "score": 38.5,
+      "score": 36.5,
       "scale": 1,
-      "momentum": 4.0,
+      "momentum": 2.0,
       "price": 600.0,
       "note": "Kandidat Neukauf"
     },
@@ -31,39 +31,39 @@
       "score": 33.4,
       "scale": 2,
       "momentum": 2.0,
-      "price": 290.81,
-      "note": "Kandidat Neukauf"
-    },
-    {
-      "ticker": "META",
-      "score": 30.2,
-      "scale": 2,
-      "momentum": 4.0,
-      "price": 665.35,
+      "price": 288.09,
       "note": "Kandidat Neukauf"
     },
     {
       "ticker": "ALV.DE",
-      "score": 28.3,
+      "score": 29.3,
       "scale": 2,
-      "momentum": 5.0,
+      "momentum": 6.0,
       "price": 486.4,
       "note": "Kandidat Neukauf"
     },
     {
-      "ticker": "HNR1.DE",
-      "score": 26.6,
-      "scale": 2,
-      "momentum": 4.0,
-      "price": 300.8,
-      "note": "Kandidat Neukauf"
+      "ticker": "MC.PA",
+      "score": 24.8,
+      "scale": 3,
+      "momentum": -2.0,
+      "price": 367.45,
+      "note": "Beobachten"
     },
     {
-      "ticker": "MC.PA",
-      "score": 22.8,
+      "ticker": "HNR1.DE",
+      "score": 24.6,
       "scale": 3,
-      "momentum": -4.0,
-      "price": 370.75,
+      "momentum": 2.0,
+      "price": 300.8,
+      "note": "Beobachten"
+    },
+    {
+      "ticker": "META",
+      "score": 23.2,
+      "scale": 3,
+      "momentum": -3.0,
+      "price": 663.51,
       "note": "Beobachten"
     },
     {
@@ -83,19 +83,19 @@
       "note": "Beobachten"
     },
     {
+      "ticker": "OR.PA",
+      "score": 19.3,
+      "scale": 3,
+      "momentum": 0.0,
+      "price": 452.5,
+      "note": "Beobachten"
+    },
+    {
       "ticker": "AI.PA",
       "score": 19.1,
       "scale": 3,
       "momentum": 0.0,
-      "price": 186.44,
-      "note": "Beobachten"
-    },
-    {
-      "ticker": "OR.PA",
-      "score": 17.3,
-      "scale": 3,
-      "momentum": -2.0,
-      "price": 453.5,
+      "price": 185.84,
       "note": "Beobachten"
     },
     {
@@ -103,7 +103,7 @@
       "score": 16.0,
       "scale": 3,
       "momentum": 2.0,
-      "price": 320.77,
+      "price": 318.32,
       "note": "Beobachten"
     },
     {
