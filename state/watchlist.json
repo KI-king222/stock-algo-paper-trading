@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T01:48:39",
+  "updated_at": "2027-01-02T01:50:27",
   "scale": "1 = hoch (nahe Kauf), 2 = mittel, 3 = niedrig",
   "items": [
     {
@@ -12,9 +12,9 @@
     },
     {
       "ticker": "ASML.AS",
-      "score": 47.8,
+      "score": 42.8,
       "scale": 1,
-      "momentum": 5.0,
+      "momentum": 0.0,
       "price": 1290.2,
       "note": "Kandidat Neukauf"
     },
@@ -28,9 +28,9 @@
     },
     {
       "ticker": "JPM",
-      "score": 33.4,
+      "score": 29.4,
       "scale": 2,
-      "momentum": 2.0,
+      "momentum": -2.0,
       "price": 288.09,
       "note": "Kandidat Neukauf"
     },
@@ -41,14 +41,6 @@
       "momentum": 6.0,
       "price": 486.4,
       "note": "Kandidat Neukauf"
-    },
-    {
-      "ticker": "MC.PA",
-      "score": 24.8,
-      "scale": 3,
-      "momentum": -2.0,
-      "price": 367.45,
-      "note": "Beobachten"
     },
     {
       "ticker": "HNR1.DE",
@@ -83,6 +75,14 @@
       "note": "Beobachten"
     },
     {
+      "ticker": "MC.PA",
+      "score": 20.8,
+      "scale": 3,
+      "momentum": -6.0,
+      "price": 367.45,
+      "note": "Beobachten"
+    },
+    {
       "ticker": "OR.PA",
       "score": 19.3,
       "scale": 3,
@@ -99,19 +99,19 @@
       "note": "Beobachten"
     },
     {
-      "ticker": "AAPL",
-      "score": 16.0,
-      "scale": 3,
-      "momentum": 2.0,
-      "price": 318.32,
-      "note": "Beobachten"
-    },
-    {
       "ticker": "MBG.DE",
       "score": 14.4,
       "scale": 3,
       "momentum": 4.0,
       "price": 39.9,
+      "note": "Beobachten"
+    },
+    {
+      "ticker": "AAPL",
+      "score": 9.0,
+      "scale": 3,
+      "momentum": -5.0,
+      "price": 318.32,
       "note": "Beobachten"
     },
     {
